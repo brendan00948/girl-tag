@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GIRL Tag · Night Teeth</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Quicksand:wght@400;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #ffe4ed;
+            font-family: 'Quicksand', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 30px;
+        }
+
+        .movie-box {
+            max-width: 960px;
+            width: 100%;
+            background: #ffffff;
+            border-radius: 32px;
+            padding: 44px 44px 48px;
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04);
+            border: 1px solid #ffd1dc;
+        }
+
+        h1 {
+            font-family: 'Fredoka One', cursive;
+            font-size: 2.8rem;
+            font-weight: 400;
+            color: #b34a6a;
+            letter-spacing: 0.5px;
+            margin-bottom: 4px;
+        }
+
+        .date {
+            font-family: 'Fredoka One', cursive;
+            font-weight: 400;
+            font-size: 1.3rem;
+            color: #b07b8b;
+            margin-bottom: 24px;
+            border-left: 4px solid #ffb3c6;
+            padding-left: 18px;
+        }
+
+        .embed-wrapper {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            background: #fce4ec;
+            border-radius: 20px;
+            border: 1px solid #ffd9e5;
+        }
+
+        .embed-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        @media (max-width: 700px) {
+            .movie-box {
+                padding: 28px 20px 32px;
+                border-radius: 24px;
+            }
+            h1 {
+                font-size: 2.0rem;
+            }
+            .date {
+                font-size: 1.0rem;
+                padding-left: 14px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 16px;
+            }
+            .movie-box {
+                padding: 18px 14px 22px;
+                border-radius: 18px;
+            }
+            h1 {
+                font-size: 1.5rem;
+            }
+            .date {
+                font-size: 0.85rem;
+                margin-bottom: 16px;
+                border-left-width: 3px;
+                padding-left: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="movie-box">
+        <h1>🎬 GIRL Tag  ·  Movie Night</h1>
+        <div class="date">📅 July 23, 2026  -  Night Teeth</div>
+
+        <div class="embed-wrapper">
+            <iframe
+                src="https://archive.org/embed/night-teeth-2021-english"
+                allowfullscreen
+                webkitallowfullscreen="true"
+                mozallowfullscreen="true">
+            </iframe>
+        </div>
+    </div>
+
+</body>
+</html>
